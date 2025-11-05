@@ -10,4 +10,12 @@ This repository contains a collection of my final year projects built using HTML
 
  How to Use
 Unzip each file and open `index.html` in your browser. For PHP projects, use XAMPP or any local server.
+## How to Use
+
+1. Download any ZIP file from the list.
+2. Extract the ZIP file on your computer.
+3. Open the folder:
+   - For HTML projects: double-click `index.html` to open in browser.
+   - For PHP projects: use XAMPP or any local server.
+     
 
